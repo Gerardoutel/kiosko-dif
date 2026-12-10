@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Asistente de Voz - DIF Huixquilucan</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #FFFFFF;
+      color: #0F172A;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      padding: 16px;
+    }
+
+    header {
+      width: 100%;
+      max-width: 900px;
+      padding-bottom: 12px;
+      border-bottom: 4px solid #004B87;
+    }
+
+    .institucion {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #004B87;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 900;
+      color: #0F172A;
+      margin-top: 6px;
+    }
+
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 900px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding: 16px 0;
+    }
+
+    .instruccion {
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: #1E293B;
+      line-height: 1.35;
+    }
+
+    /* Marco donde carga tu agente de Napster */
+    .contenedor-agente {
+      width: 100%;
+      height: 520px;
+      border: 4px solid #004B87;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+      background-color: #F8FAFC;
+    }
+
+    .contenedor-agente iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Botón alternativo por si el navegador bloquea el micrófono dentro del marco */
+    .btn-directo {
+      display: inline-block;
+      background-color: #0056B3;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 1.35rem;
+      font-weight: 800;
+      padding: 16px 28px;
+      border-radius: 16px;
+      border: 3px solid #003366;
+    }
+
+    footer {
+      width: 100%;
+      max-width: 900px;
+      padding-top: 12px;
+      border-top: 3px solid #CBD5E1;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #334155;
+    }
+
+    footer strong {
+      color: #004B87;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="institucion">DIF Huixquilucan • Módulo de Orientación</div>
+    <h1>Asistente Virtual de Voz</h1>
+  </header>
+
+  <main>
+    <p class="instruccion">
+      Toque el micrófono abajo y haga su pregunta en voz alta sobre trámites, servicios o Casas de Día.
+    </p>
+
+    <div class="contenedor-agente">
+      <iframe
+        src="https://agent.napster.ai/dif-huixquilucan"
+        allow="microphone; camera; autoplay; clipboard-read; clipboard-write"
+        title="Asistente de Voz DIF Huixquilucan">
+      </iframe>
+    </div>
+
+    <a class="btn-directo" href="https://agent.napster.ai/dif-huixquilucan" target="_blank" rel="noopener">
+      ABRIR EN PANTALLA COMPLETA
+    </a>
+  </main>
+
+  <footer>
+    ¿Necesita hablar con una persona? Llame al <strong>55 8284 1740</strong>
+  </footer>
+
+</body>
+</html>
